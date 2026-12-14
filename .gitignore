@@ -1,0 +1,27 @@
+# Datasets
+PlantVillage/
+plant_doc/
+
+# Model checkpoints & backups
+checkpoints/
+backup/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Python cache & environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE / Notebook artifacts
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+
